@@ -1,6 +1,6 @@
-Welcome to the Pearls Robotics wiki!
+Welcome to the Perls Robotics wiki!
 
-Pearls is a software stack that provides infrastructure for multiple projects, such as the Stanford Robotics Cloud Crowdsourcing project, VR robotics, RL algorithm research, etc. 
+Perls is a software stack that provides infrastructure for multiple projects, such as the Stanford Robotics Cloud crowd-sourcing, VR robotics, RL algorithm research, etc. 
 
 # List of Contents
 * System Architecture
